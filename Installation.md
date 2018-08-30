@@ -26,7 +26,6 @@
     ```
 
 1. Open a `tmux` session and press `prefix` + <kbd>I</kbd>
-1. Done!
 
 [fish]: https://fishshell.com/
 [tpm]: https://github.com/tmux-plugins/tpm
