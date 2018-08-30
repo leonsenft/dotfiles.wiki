@@ -25,7 +25,7 @@
     git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm
     ```
 
-1. Open a `tmux` session and press `prefix` + <kbd>I</kbd>
+1. Open a `tmux` session and press `prefix` + <kbd>I</kbd> to install plugins.
 
 [fish]: https://fishshell.com/
 [tpm]: https://github.com/tmux-plugins/tpm
