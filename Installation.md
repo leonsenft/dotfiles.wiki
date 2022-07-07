@@ -11,6 +11,12 @@
     git --git-dir=$HOME/.dotfiles --work-tree=$HOME checkout
     ```
 
+1. Hide untracked files:
+
+   ```sh
+   dot config --local status.showUntrackedFiles no
+   ```
+
 1. Install [vim-plug][vim-plug]:
 
     ```sh
